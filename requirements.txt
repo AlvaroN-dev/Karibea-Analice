@@ -5,3 +5,5 @@ wordcloud
 matplotlib
 textblob
 seaborn
+statsmodels
+squarify
