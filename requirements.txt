@@ -1,0 +1,7 @@
+pandas
+numpy
+faker 
+wordcloud
+matplotlib
+textblob
+seaborn
