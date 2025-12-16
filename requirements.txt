@@ -7,3 +7,5 @@ textblob
 seaborn
 statsmodels
 squarify
+sqlalchemy
+psycopg2-binary
