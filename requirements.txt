@@ -1,3 +1,11 @@
 pandas
 numpy
 faker 
+wordcloud
+matplotlib
+textblob
+seaborn
+statsmodels
+squarify
+sqlalchemy
+psycopg2-binary
